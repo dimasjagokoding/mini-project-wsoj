@@ -1,0 +1,26 @@
+
+# Data mentah dan hasil pemrosesan
+data/raw/
+data/clean/
+
+# File backup dan arsip
+backup/
+archive/
+
+# Log proses
+logs/*.log
+
+# File sementara
+*.tmp
+*.temp
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# File konfigurasi lokal
+.env
+
+# File sistem Windows
+Thumbs.db
+Desktop.ini
